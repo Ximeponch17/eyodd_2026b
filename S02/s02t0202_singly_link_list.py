@@ -4,7 +4,7 @@ from s02t0201_linked_list import Node
 # Creando la clase de una lista enlazada
 class SinglyLinkedList:
     # Consturctor 
-    def _init_(self):
+    def __init__(self):
         self.head = None
         self.tail = None
         self.size = 0
